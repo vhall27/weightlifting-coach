@@ -2,7 +2,7 @@
 
 LiftCoach is a weightlifting feedback device built around the Seeed Studio XIAO ESP32-C3. It uses a distance sensor to count reps and estimate bar speed, an accelerometer to estimate movement stability, and a vibration motor to give feedback when the bar moves too fast.
 
-[Read the full project report here](AA126%Personal%Project%Report.pdf)
+[Read the full project report here](https://github.com/vhall27/weightlifting-coach/blob/main/AA126%20Personal%20Project%20Report.pdf)
 
 ## Files
 
